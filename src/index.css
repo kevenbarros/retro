@@ -15,11 +15,18 @@
 }
 
 html,
-body,
-#root {
+body {
   margin: 0;
   padding: 0;
   height: 100%;
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+  /* dvh acompanha a barra de URL do celular; vh fica como fallback */
+  height: 100vh;
+  height: 100dvh;
 }
 
 body {
