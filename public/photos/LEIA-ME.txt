@@ -1,0 +1,11 @@
+As fotos agora ficam em  src/assets/  com a data no nome (dd-mm-aaaa.jpeg).
+
+Para adicionar uma foto nova:
+  1. Salve em src/assets/ como, por exemplo, 25-12-2026.jpeg
+  2. Em src/data/story.js, importe no topo:
+       import foto25dez2026 from '../assets/25-12-2026.jpeg'
+  3. Adicione na lista `photos`:
+       { src: foto25dez2026, label: '25 dez 2026', caption: 'Nosso Natal' },
+
+A "foto futura" segue o mesmo caminho: importe e aponte em futurePhoto.src.
+Esta pasta (public/photos) não é mais usada para as fotos.

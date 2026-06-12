@@ -1,0 +1,10 @@
+Coloque a música de vocês AQUI como:
+
+  nossa-musica.mp3
+
+(ou ajuste o nome em src/data/story.js -> song.file)
+
+A música toca de fundo a partir do primeiro toque na tela
+(navegadores não deixam tocar som sem um clique antes).
+Tem botão de mudo no canto superior direito.
+Formatos: .mp3, .m4a ou .ogg.
